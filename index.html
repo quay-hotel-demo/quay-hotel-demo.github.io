@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quay Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <span class="brand">Quay Hotel</span>
+      <p>Twelve rooms above the harbour. Fictional demo site: there is no hotel, and no booking is taken.</p>
+    </header>
+    <main>
+      <section class="panel" aria-labelledby="stay-heading">
+        <h2 id="stay-heading">Before you arrive</h2>
+        <p>Three things help the front desk: what access you need, which languages you read, and roughly where you travel from. If you keep them on <a id="steward-link" href="https://pocket-steward.github.io/">Pocket Steward</a>, this page can ask it. You choose there what the hotel learns.</p>
+        <p><button type="button" id="ask-steward">Ask my Pocket Steward</button> <span class="hint">No AI and no key. It opens Pocket Steward's own window; nothing is ticked there until you tick it.</span></p>
+        <p id="ask-steward-status" role="status"></p>
+      </section>
+      <section class="panel" aria-labelledby="card-heading">
+        <h2 id="card-heading">What the front desk would see</h2>
+        <p id="card-empty">Nothing yet. This page keeps what you release only until you close or reload it.</p>
+        <dl id="card"></dl>
+      </section>
+    </main>
+  </body>
+</html>
